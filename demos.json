@@ -1,0 +1,50 @@
+[
+ {
+  "project": "Robots that learn from their own mistakes",
+  "date": "2026-12-27",
+  "title": "From video to simulation",
+  "what": "A robot scene rebuilt in 3D from a few videos.",
+  "contains": "3D rebuild, real video and Cosmos 3 video side by side.",
+  "url": "video-to-simulation/"
+ },
+ {
+  "project": "Robots that learn from their own mistakes",
+  "date": "2026-12-26",
+  "title": "Related work: 3D copies of real scenes",
+  "what": "Videos from other groups.",
+  "contains": "Videos and pictures of 14 projects, from their own pages.",
+  "url": "related-work/"
+ },
+ {
+  "project": "Robot arm tests (SO-101)",
+  "date": "2026-12-16",
+  "title": "Robot arm with a planner",
+  "what": "One AI model plans, a second one moves the arm.",
+  "contains": "Recordings in simulation and on the real arm, with a timeline and a 3D robot.",
+  "url": "https://alxdofficial.github.io/gr00t2-rollouts/"
+ },
+ {
+  "project": "Robot arm tests (SO-101)",
+  "date": "2026-12-13",
+  "title": "Three robot models compared",
+  "what": "The same simulated tasks, side by side.",
+  "contains": "Videos of three models in eight scenes; the instruction or the camera angle changes.",
+  "url": "three-models/"
+ },
+ {
+  "project": "3D scenes from a few photos",
+  "date": "2026-12-13",
+  "title": "3D scenes: original and fine-tuned",
+  "what": "3D scenes made from three photos.",
+  "contains": "Real and simulated robot scenes in 3D, original and fine-tuned model.",
+  "url": "https://alxdofficial.github.io/splat-previews/"
+ },
+ {
+  "project": "HALO: activities from motion sensors",
+  "date": "2026-10-12",
+  "title": "How HALO recognises an activity",
+  "what": "An interactive diagram.",
+  "contains": "Plays each step on a real example, such as walking or climbing stairs.",
+  "url": "https://alxdofficial.github.io/halo/"
+ }
+]

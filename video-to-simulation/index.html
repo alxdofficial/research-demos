@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en"><head><meta name="robots" content="noindex,nofollow"><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1"><title>From video to simulation</title>
+<script type="importmap">{"imports":{"three":"./lib/three.module.js","three/addons/":"./lib/","@sparkjsdev/spark":"./lib/spark.module.min.js"}}</script>
+<link rel="stylesheet" href="style.css"></head><body>
+<header><div class="wrap"><h1>From video to simulation</h1><select id="scene" aria-label="Scene"></select></div></header>
+<main class="wrap">
+<div id="show">
+ <div id="bigbar"><div class="seg" id="which"><button data-big="t3d">3D rebuild</button><button data-big="treal">Real</button><button data-big="tcos">Cosmos 3</button></div><button id="fulls">Full screen</button><button id="shut">Close</button></div>
+ <figure class="tile3" id="t3d"><figcaption>3D rebuild</figcaption><div class="screen" id="view"><button id="mode">Normal</button><button id="back">Back</button><div id="busy"><span>Loading…</span></div></div></figure>
+ <figure class="tile3" id="treal"><figcaption>Real</figcaption><div class="screen"><video id="realv" muted playsinline preload="auto"></video><img id="realp" alt="Real photo" draggable="false"></div></figure>
+ <figure class="tile3" id="tcos"><figcaption>Cosmos 3</figcaption><div class="screen"><video id="cosv" muted playsinline preload="auto"></video><div id="cosmsg"></div></div></figure>
+ <div id="ctl">
+  <div class="row" id="play-row"><button id="play">Play</button><input id="time" type="range" min="0" max="1" step="0.001" value="0" aria-label="Time">
+   <select id="speed" aria-label="Speed"><option value="0.25">0.25×</option><option value="0.5">0.5×</option><option value="1" selected>1×</option><option value="2">2×</option><option value="4">4×</option></select></div>
+  <div class="row" id="choices"><span>Cosmos 3</span><div class="seg" id="model"><button data-pick="edge">Edge</button><button data-pick="nano">Nano</button></div><div class="seg" id="length"><button data-pick="whole">Whole video</button><button data-pick="key">Key moment</button></div></div>
+  <div id="films"></div>
+ </div></div>
+</main><footer><div class="wrap"><a href="../">All demos</a> &nbsp; <a href="credits.html">Credits</a></div></footer>
+<script type="module" src="page.js"></script></body></html>
